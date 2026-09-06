@@ -75,8 +75,8 @@ if ((bytecode & 0x80) != 0) {
 25 XXYY - pops YY values from stack, executes sub opcode XX. see Opcode 25 Sub Opcodes below
 26
 27
-28 XXXX - pop value from stack, jump to XXXX if popped value is true
-29 XXXX - pop value from stack, jump to XXXX if popped value is false
+28 XXXX - pop value from stack, jump to XXXX if popped value is false
+29 XXXX - pop value from stack, jump to XXXX if popped value is true
 2A XXXX - jump to XXXX
 ```
 
